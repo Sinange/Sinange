@@ -1,9 +1,15 @@
 - 👋 Hi, I’m @Sinange
 - 👀 I’m interested in  programming...
-- 💞️ I’m looking to collaborate on  javascript, java, python ,c,c# c++,php,sql & many  more other languages android  development front and back end programming...
 - 📫 How to reach me through  the email 📧 briansinange@gmail.com...
-- Go to My webpage  https://briansinange.co.ke
-and find amazing collections  of mine with source code .
+- Go to My webpage  https://sinange.com
+and find amazing collections  of mine.
+- Some Projects I have done and they are hosted:
+   - https://billing.sinange.com
+   - https://talekschool.sinange.com
+- Give a star or  buy a project  to support me
+
+- Find my repository source code  here https://github.com/Sinange
+  
 
 
 <!---
