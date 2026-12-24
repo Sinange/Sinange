@@ -7,7 +7,7 @@ and find amazing collections  of mine.
    - https://billing.sinange.com
    - https://talekschool.sinange.com
    - https://mightyda.sinange.com 
--Go to My  YouTube channel  https://youTube.com/@BrianSinange and find tutorials  in how to find demos and how to use some apps
+-Go to My  YouTube channel  https://youTube.com/@BrianSinange and find tutorials  in to find demos on how to use some  of my Apps
 - Give a star or  buy a project  to support me
 
 - Find my repository source code  here https://github.com/Sinange
